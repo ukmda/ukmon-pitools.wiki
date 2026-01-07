@@ -7,10 +7,10 @@ The commonest by far is that the event really was seen by only one camera. Varia
 Another reason why events might not match is that they might be different meteors at the same time. This is more common than you might think and we often see a single 10s clip containing two or even three meteors, especially during showers. Plus of course with 100+ cameras in the UK, its inevitable that we will have two unrelated meteors seen from say Cornwall and Glasgow at the same time. 
 ### Calibration Problems
 Another possibility is that RMS wasn't able to recalibrate the detection. Every morning, RMS reviews and recalibrates the astrometry and photometry of each individual detection from the previous night. If the recalibration fails - normally because not enough stars were visible - then that detection will be marked uncalibrated and excluded from the solver.  
-There's more information about calibration and what to look for [here](https://github.com/markmac99/ukmon-pitools/wiki/Why-are-meteors-sometimes-missed#Bad_Platepar)
+There's more information about calibration and what to look for [here](https://github.com/ukmda/ukmon-pitools/wiki/Why-are-meteors-sometimes-missed#Bad_Platepar)
 
 ### Timing or other Discrepancies
-Even if an image is calibrated and visually matches other images, it still might not be possible to correlate it all. Sometimes, images are rejected because they would introduce too large an error in the result, or would prevent a solution being found altogether. Indeed, the data might not be solvable as some data issue excludes too many cameras. For more information on this see [here](https://github.com/markmac99/ukmon-pitools/wiki/Trajectory-Solver-Failures)
+Even if an image is calibrated and visually matches other images, it still might not be possible to correlate it all. Sometimes, images are rejected because they would introduce too large an error in the result, or would prevent a solution being found altogether. Indeed, the data might not be solvable as some data issue excludes too many cameras. For more information on this see [here](https://github.com/ukmda/ukmon-pitools/wiki/Trajectory-Solver-Failures)
 
 Whats going on here is that after grouping detections with similar timestamps the solver reviews all possible combinations to find the best solution that matches all the cameras, within a decent margin of error. Sometimes, due to the viewing angle, local obstructions, cloud passing through the image, distance, elevation etc, the data from a camera can't be made to fit with the others without creating too large an uncertainty in the result. 
 
@@ -48,6 +48,6 @@ If its a clear night, and this report says "NO MATCHED STARS" in big letters, th
 
 If the sticks show a distinct pattern - all pointing in one direction or forming a 'swirl' or anything like that, then the camera is moving on its mount and must be secured. The platepar may then also need to be refitted, but usually RMS will automatically recover.
 
-If you need to redo the platepar, there's a [separate wiki entry](https://github.com/markmac99/ukmon-pitools/wiki/How-to-create-a-Platepar-File) on that. 
+If you need to redo the platepar, there's a [separate wiki entry](https://github.com/ukmda/ukmon-pitools/wiki/How-to-create-a-Platepar-File) on that. 
 
 [[/images/calib_report.jpg]]

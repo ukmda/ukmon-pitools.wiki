@@ -4,7 +4,7 @@ In real time, it analyses this data in chunks of 256 frames to look for movement
 
 In the morning after data capture finishes, it re-checks the data, confirms probable meteors, and uploads the results to the GlobalMeteorNetwork servers for further detailed scientific analysis. Additionally, if you install the UKMON toolset, the data are uploaded to the UK Meteor Network's servers too. 
 
-If you're new to RMS, there are instructions on how to set up the software [https://github.com/markmac99/ukmon-pitools/wiki/UKMON-Pi-Toolset-FAQ#How_do_i_install_the_Tools here].
+If you're new to RMS, there are instructions on how to set up the software [https://github.com/ukmda/ukmon-pitools/wiki/UKMON-Pi-Toolset-FAQ#How_do_i_install_the_Tools here].
 
 The software is written in python. Its maintained by a team of professional meteor scientists from several universities as well as amateur enthusiasts and generates science-quality data used in real research projects. Many papers have now been published based on the data, and we've even discovered new meteor showers. 
 

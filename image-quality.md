@@ -2,7 +2,7 @@
 ## How can i view the FF files / jpegs ?
 The jpegs can be viewed with any image viewer, though personally i really like FastStone [link](https://www.faststone.org/). The website is klunky but the tool is great.
 
-The FF files are best viewed with a tool that was created specially for them, CMN_BinViewer. Because they're not normal FITS files, tools like FitsLiberator or Pixinsight will misunderstand them. More info on CMN_Binviewer can be found [here](https://github.com/markmac99/ukmon-pitools/wiki/Using-Binviewer). 
+The FF files are best viewed with a tool that was created specially for them, CMN_BinViewer. Because they're not normal FITS files, tools like FitsLiberator or Pixinsight will misunderstand them. More info on CMN_Binviewer can be found [here](https://github.com/ukmda/ukmon-pitools/wiki/Using-Binviewer). 
 
 ## The videos / jpgs are very grainy. Is that right?
 Yes. The system is designed for scientific data capture, and so image quality is discarded in favour of data quality. 
@@ -16,7 +16,7 @@ There are three possible causes:
 * Pi is overheating. Check the fan and check its not dusty or in full sun or in a location with high ambient temperature.
 * You have a Pi4 with the old 'gstreamer' data capture routine. See [[Pi-and-Camera-FAQ#Advanced]] for advice.
 ## I have lots of moths/bats/aircraft, can i get rid of them?
-The data analysis we run on the server removes these but if you want to generate cleaner data for outreach or sharing you can use CMN_binViewer to eliminate bad data. See [this](https://github.com/markmac99/ukmon-pitools/wiki/Using-Binviewer) FAQ for more details. 
+The data analysis we run on the server removes these but if you want to generate cleaner data for outreach or sharing you can use CMN_binViewer to eliminate bad data. See [this](https://github.com/ukmda/ukmon-pitools/wiki/Using-Binviewer) FAQ for more details. 
 
 ## The image is upside down!
 See [this](https://globalmeteornetwork.org/wiki/index.php?title=Main_Page#Viewing_the_data) section of the GMN wiki for why that might not actually be true. 
@@ -36,7 +36,7 @@ There are a few things to try.
 * If the Pi is connecting over 5GHz wifi then try the 2.4GHz band.  And vice-versa if its on the 2.4GHz band already. 
 * Make sure nothing is plugged into the USB3 ports. There's a [known problem](https://www.reddit.com/r/raspberry_pi/comments/gp3jhm/raspberry_pi_4s_usb_30_ports_are_causing) with USB3 on Pi4s creating wifi interference.
 * Its also possible there's a nearby radio-loud source interfering with wifi. Ring doorbells, wireless printers etc are possible culprits. Many of these devices contain a Wifi Access Point which can swamp your router's signal. Try turning them off or disabling their AP if possible. 
-* Finally, if signal is weak its possible the pi is simply losing the network connection. The script described [here](https://github.com/markmac99/ukmon-pitools/wiki/Network-Check-Script-installation here) might help. Note that this is quite a techy solution. 
+* Finally, if signal is weak its possible the pi is simply losing the network connection. The script described [here](https://github.com/ukmda/ukmon-pitools/wiki/Network-Check-Script-installation here) might help. Note that this is quite a techy solution. 
 
 ## My camera stopped working
 If you tried running ShowLiveStream but got some gobbledygook followed by 

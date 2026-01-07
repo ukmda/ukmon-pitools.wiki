@@ -6,7 +6,7 @@ If the setting doesn't exist, just add it, and if you're running a multi-camera 
 # If the meteor was missed
 If you're not running our toolset, or if the meteor was missed by the detection algorithm then provided you have at least
 the FF file there are two options:
-1) If you have the FR file too, then follow [this](https://github.com/markmac99/ukmon-pitools/wiki/Creating-Higher-Resolution-Videos) guidance to create higher resolution video.
+1) If you have the FR file too, then follow [this](https://github.com/ukmda/ukmon-pitools/wiki/Creating-Higher-Resolution-Videos) guidance to create higher resolution video.
 2) If you only have the FF file then follow the steps below.
 
 ## Creating low res video

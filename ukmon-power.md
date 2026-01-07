@@ -30,7 +30,7 @@ Secondly when not in use the Pi's screensaver will kick in so you should plug a 
 
 If the Pi still doesn't respond, check that its alive by pinging it from another computer on your network:<blockquote>ping {ip-address-of-pi}</blockquote> Also try unplugging and reattaching the monitor. 
 
-If you can access it with a keyboard and mouse but you can't connect remotely then it is likely that powersaving has disabled the wifi. See [here](https://github.com/markmac99/ukmon-pitools/wiki/Pi-and-Camera-FAQ#the-pi-keeps-losing-network-connection) for more advice on this problem.
+If you can access it with a keyboard and mouse but you can't connect remotely then it is likely that powersaving has disabled the wifi. See [here](https://github.com/ukmda/ukmon-pitools/wiki/Pi-and-Camera-FAQ#the-pi-keeps-losing-network-connection) for more advice on this problem.
 
 If you can't access it with keyboard and mouse then check the power and status LEDs next to the SD card slot. The red LED indicates power is on. The green LED will flash every few seconds if the network is connected, and will flicker when data is being written to the card. 
 

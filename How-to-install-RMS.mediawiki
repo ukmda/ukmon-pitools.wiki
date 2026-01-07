@@ -1,5 +1,5 @@
 ==How do I install RMS?==
-If you want to contribute to both GMN and UKMON, follow [https://github.com/markmac99/ukmon-pitools/wiki/UKMON-Pi-Toolset-FAQ#How_do_i_install_the_UKMON_Tools these] instructions. 
+If you want to contribute to both GMN and UKMON, follow [https://github.com/ukmda/ukmon-pitools/wiki/UKMON-Pi-Toolset-FAQ#How_do_i_install_the_UKMON_Tools these] instructions. 
 
 If you only want to contribute to GMN, or you're not in or near the UK, follow [https://globalmeteornetwork.org/wiki/index.php?title=Main_Page#RMS_Software_Installation these instructions] on the GMN wiki.
 

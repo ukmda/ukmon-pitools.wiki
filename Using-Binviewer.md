@@ -5,7 +5,7 @@ It is preinstalled on the Pi, but its quite slow to run and should never be used
 # Installation 
 The easiest way to use it is to install it on your PC, Linux PC or Mac. There is a Windows package available [here](https://github.com/CroatianMeteorNetwork/cmn_binviewer/releases). For MacOS or Linux, you'll need to install the Python source from [here](https://github.com/CroatianMeteorNetwork/cmn_binviewer/blob/master/README.md).
 
-You will also need to copy the ArchivedFiles folders to your PC or Mac, as explained [here](https://github.com/markmac99/ukmon-pitools/wiki/Pi-and-Camera-FAQ#How_can_i_copy_data_from_the_Pi).
+You will also need to copy the ArchivedFiles folders to your PC or Mac, as explained [here](https://github.com/ukmda/ukmon-pitools/wiki/Pi-and-Camera-FAQ#How_can_i_copy_data_from_the_Pi).
 
 # Basic Usage
 Once installed, the programme is fairly easy to use. You can use it on any folder containing FF files and the corresponding FTP file, but normally you'll be using it on a folder in the ArchivedFiles area, which contains the images that RMS categorised as probable meteors.
@@ -36,7 +36,7 @@ Once you confirm the last image in the list, Binviewer will copy the confirmed i
 to have frozen, so wait a few minutes. 
 
 # Whats next ?
-Once you've confirmed you can use RMS utilities to for example stack the data, rerun shower associations, create MP4s etc. See [this](https://github.com/markmac99/ukmon-pitools/wiki/RMS-Data-Files#Other_files_you_can_create) FAQ for more information about using the utilities. 
+Once you've confirmed you can use RMS utilities to for example stack the data, rerun shower associations, create MP4s etc. See [this](https://github.com/ukmda/ukmon-pitools/wiki/RMS-Data-Files#Other_files_you_can_create) FAQ for more information about using the utilities. 
 
 # The Binviewer Application 
 ![](images/binviewer.jpg)

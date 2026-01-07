@@ -7,7 +7,7 @@ Follow [**these instructions**](https://globalmeteornetwork.org/wiki/index.php?t
 
 * Once you've burned the image (see note below), insert the SD card into the Pi, boot it and follow the onscreen instructions to configure RMS. 
 
-* Once you have RMS configured and ready to run you can add the UKMON tools by following the instructions [**here**](https://github.com/markmac99/ukmon-pitools/blob/main/README.md)
+* Once you have RMS configured and ready to run you can add the UKMON tools by following the instructions [**here**](https://github.com/ukmda/ukmon-pitools/blob/main/README.md)
 
 ## A note on burning the card and and on first boot. 
 We recommend Balena Etcher to burn the image to disk. You don't need to uncompress the image as Balena will recognise it. 
@@ -50,7 +50,7 @@ During the day, when the system isn't capturing data, open a Terminal window and
 ``` bash 
 cd $HOME/source
 mv ukmon-pitools ukmon-pitools.old
-git clone https://github.com/markmac99/ukmon-pitools.git
+git clone https://github.com/ukmda/ukmon-pitools.git
 cp ukmon-pitools.old/ukmon.ini ./ukmon-pitools
 cp ukmon-pitools.old/live.key ./ukmon-pitools
 ```

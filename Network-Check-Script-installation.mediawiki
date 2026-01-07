@@ -1,6 +1,6 @@
 '''You will need some familiarity with Linux to use this script. '''
 
-* Download the script from [https://raw.githubusercontent.com/wiki/markmac99/ukmon-pitools/networkCheck.sh here] (if the link opens in your web browser then right click and select Save As).
+* Download the script from [https://raw.githubusercontent.com/wiki/ukmda/ukmon-pitools/networkCheck.sh here] (if the link opens in your web browser then right click and select Save As).
 * Copy it to /home/pi on your Pi. 
 * Make sure the file is in unix format as follows:
 ** open the Pi's file manager and locate the file.

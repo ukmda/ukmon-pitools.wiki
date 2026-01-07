@@ -1,6 +1,6 @@
 * [[What is RMS]]? Information about the RMS system, how it works and what it does. 
 * [[How to install RMS| How do i install it]]? Instructions for both UKMON and non-UKMON members. 
-* [[Fixing RMS Issues| https://github.com/markmac99/ukmon-pitools/wiki/Fixing-RMS-Issues]] Fixing issues with RMS. 
+* [[Fixing RMS Issues| https://github.com/ukmda/ukmon-pitools/wiki/Fixing-RMS-Issues]] Fixing issues with RMS. 
 * [[RMS Data Files and Utilities]] - what does RMS produce and what extra files can I create? 
 * [[How to create a Platepar File]] so that your data is calibrated. 
 * [[How to create a Mask]] to exclude terrestrial objects.

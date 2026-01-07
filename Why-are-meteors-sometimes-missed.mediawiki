@@ -64,4 +64,4 @@ The same sum is then done for the meteor in each frame where its visible. The va
 
 If not enough stars are visible, then RMS can't get a good estimate of brightness or position. This might seem picky but remember RMS is a *scientific* tool, aiming to generate data that is high quality. So for example if a reference star happened to pass behind thin cloud at the wrong time, you'd overestimate the meteor magnitude. By plotting a graph of 20 or more stars, you reduce the error bars. 
 
-[[ https://github.com/markmac99/ukmon-pitools/wiki/images/bad-platepars.jpg ]]
+[[ https://github.com/ukmda/ukmon-pitools/wiki/images/bad-platepars.jpg ]]

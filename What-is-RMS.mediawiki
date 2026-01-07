@@ -1,4 +1,4 @@
-RMS stands for Raspberry Pi Meteor System. The RMS system runs on a Raspberry Pi (4b preferred), and uses a low-cost security camera to continuously capture images of the night sky. 
+RMS stands for Raspberry Pi Meteor System. The RMS system runs on a Raspberry Pi (4b or 5 required), and uses a low-cost security camera to continuously capture images of the night sky. 
 
 In real time, it analyses this data in chunks of 256 frames to look for movement that could be meteors, and keeps a log of potential events. 
 

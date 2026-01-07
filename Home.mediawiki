@@ -2,8 +2,13 @@
 
 This wiki/FAQ contains information to help you to set up and maintain your camera and Pi, and to install and use RMS and the UKMON tools. Its aimed at UK users, but the information on RMS, cameras and the Pi are applicable to all users worldwide. 
 
-If you're new to RMS and want to find out more, start by reading [[What is RMS]]? Once you're ready to set up a system, get in touch by joining the [https://groups.io/g/ukmeteornetwork/ forum] on groups.io and take a look at the [[Pi and Camera FAQ]] where you will find a link to instructions on the parts required and step by step instructions. Then read [https://github.com/ukmda/ukmon-pitools/wiki/Using-the-UKMON-RMS-Image this link] for instructions on how to install and configure the RMS software. 
+If you're new to RMS and want to find out more, start by reading [[What is RMS]]? or get in touch by joining the [https://groups.io/g/ukmeteornetwork/ forum] on groups.io. 
 
+Once you're ready to set up a system, and take a look at [https://globalmeteornetwork.org/wiki/index.php?title=Build_A_Camera this link] on the GMN website, where you will find complete instructions and a list of the parts required to build an RMS station
+
+Once you've built your camera, you can add the UKMON tools as explained [https://github.com/ukmda/ukmon-pitools/blob/main/README.md here]. 
+
+You can also browse our FAQs which will explain a lot about the system, how it works and what it does. 
 
 * [[RMS FAQ]]
 * [[Pi and Camera FAQ]]

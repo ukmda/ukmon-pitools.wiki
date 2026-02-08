@@ -20,14 +20,11 @@ Not really, for three reasons:
 * All this means that you *might* be able to copy one card to another, but then again it might fail at the last second, or appear to succeed but actually fail.  
 * I've even had one card which, when it reached the end of available space started overwriting from the beginning, deleting the data that was already there. 
 
-## Backing up the SD card
+## Restoring the SD card
 The easiest way to do this is to download the latest image linked 
-[here](ukmon-general#how-do-i-install-the-ukmon-tools), burn it to a new card, and then copy the config files 
-off your backup USB stick. 
+[here](ukmon-general#how-do-i-install-the-ukmon-tools), burn it to a new card.
 
-Note that you won't be able to directly access the main partition on the card from Windows, because it uses the Linux filesystem extfs. So to copy the files you'll need to insert the card into either a Linux or Mac PC, or 
-into a pi. The simplest approach is to temporarily shut your Pi down during the day, swap the cards, 
-then restart. Wait till RMS and our toolset have updated, then copy over the config files and reboot to check its
+Then boot the Pi with the new card and with a monitor or TV, keyboard and mouse attached. Let RMS run through its complete initialisation process, but don't send any SSH keys to anyone. Once RMS has completely finished installing, you can restore the files back off your backup USB stick. Make sure that the files in the .ssh folder have the correct permissions - see next section - and RMS should now be ready. Reboot to check its
 all worked. 
 
 ## My card died, how do i restore it?

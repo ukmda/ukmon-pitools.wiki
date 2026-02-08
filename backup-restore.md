@@ -22,10 +22,7 @@ Not really, for three reasons:
 
 ## Restoring the SD card
 The easiest way to do this is to download the latest image linked 
-[here](ukmon-general#how-do-i-install-the-ukmon-tools), burn it to a new card.
-
-Then boot the Pi with the new card and with a monitor or TV, keyboard and mouse attached. Let RMS run through its complete initialisation process, but don't send any SSH keys to anyone. Once RMS has completely finished installing, you can restore the files back off your backup USB stick. Make sure that the files in the .ssh folder have the correct permissions - see next section - and RMS should now be ready. Reboot to check its
-all worked. 
+[here](ukmon-general#how-do-i-install-the-ukmon-tools), burn it to a new card and then proceed as in the next section.
 
 ## My card died, how do i restore it?
 * Download the latest RMS image as explained [here](ukmon-general#how-do-i-install-the-ukmon-tools).

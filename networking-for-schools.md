@@ -29,9 +29,13 @@ For security and stability, the operating system must be kept up to date by runn
 ``` bash
 sudo apt-get update && sudo apt-get upgrade -y
 ```
-at least monthly. This process requires access to Raspberry Pi's public APT repositories over https. It may also require access to other Debian repositories, but all connections are via https. 
+at least monthly. This process requires access to Raspberry Pi's public APT repositories over https. It may also require access to other Debian repositories, but all connections are via https. This list covers both Pi3 and Pi4, for operating system versions from Buster to Trixie. 
 * raspbian.raspberrypi.org
 * archive.raspberrypi.org
+* archive.raspberrypi.com
+* legacy.raspian.org
+* deb.debian.org
+
 
 If you have Teamviewer installed, access to the Teamviewer repo is also required:
 * linux.teamviewer.com

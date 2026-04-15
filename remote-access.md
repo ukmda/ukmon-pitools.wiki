@@ -13,6 +13,7 @@ Absolutely. Just login with the username/password you set up, or if you're famil
 Because RMS is used globally by both amateurs and by teams who run outreach in observatories, we provide multiple options. Observatories may already have say TeamViewer or VNC accounts, or use other solutions for other equipment. 
 
 ## How do i reset the AnyDesk ID
+Anydesk IDs must be globally unique so if you've used the RMS image, you must reset the ID before use. 
 Login either using SSH or login directly on the Pi using a keyboard and mouse, then run the following:
 ```bash
 sudo rm /etc/anydesk/service.conf
@@ -24,7 +25,9 @@ The last commnd wil display the new ID.
 IMPORTANT NOTE: anydesk will obviously drop any connections when you restart it, so don't try this while logged in with AnyDesk !
 
 ## How do i reset the RustDesk ID?
-Login either using SSH or login directly on the Pi using a keyboard and mouse - Rustdesk will obviously drop any connections when you stop it so you must be logged in via another means - then run the following:
+Client IDs must be globally unique so there can be problems if you're using an RMS image with Rustdesk preinstalled.
+
+We suggest updating the ID to use the camera ID plus a number eg `UK1234-5678`. To do this, login either using SSH or login directly on the Pi using a keyboard and mouse - Rustdesk will obviously drop any connections when you stop it so you must be logged in via another means - then run the following:
 
 ```bash
 sudo systemctl stop rustdesk
@@ -34,7 +37,6 @@ sudo systemctl start rustdesk
 ```
 Note that you're replacing `enc_id` with `id` - RustDesk will then re-encrypt the ID after starting up. 
 
-Client IDs must be globally unique so one idea is to use the camera ID plus a number eg `UK1234-5678`
 
 ## Can i get rid of unused ones?
 You can remove Teamviewer, NoMachine and AnyDesk using <blockquote>sudo apt-get remove Teamviewer* anydesk* nomachine* </blockquote>

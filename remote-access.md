@@ -23,6 +23,18 @@ The last commnd wil display the new ID.
 
 IMPORTANT NOTE: anydesk will obviously drop any connections when you restart it, so don't try this while logged in with AnyDesk !
 
+## How do i reset the RustDesk ID?
+Login either using SSH or login directly on the Pi using a keyboard and mouse, then run the following:
+```bash
+sudo systemctl stop rustdesk
+sudo nano /root/.config/rustdesk/RustDesk.toml
+(now replace the enc_id='<string>'  entry with id='<required client_id>')
+sudo systemctl start rustdesk
+```
+Client IDs must be globally unique so one idea is to use the camera ID plus a number eg `UK1234-5678`
+
+IMPORTANT NOTE: Rustdesk will obviously drop any connections when you stop it so you must be logged in via another means. 
+
 ## Can i get rid of unused ones?
 You can remove Teamviewer, NoMachine and AnyDesk using <blockquote>sudo apt-get remove Teamviewer* anydesk* nomachine* </blockquote>
 Note the asterisks after each word, these are important! 

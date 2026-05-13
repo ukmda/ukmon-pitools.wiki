@@ -43,7 +43,7 @@ If you have Teamviewer installed, access to the Teamviewer repo is also required
 ## UKMON tools
 There are no inbound connection requirements. All connections are outbound and originate from the toolset. The following connections are made:  
 
-* SFTP connection on port 22 to our server hosted in Amazon Web Services (AWS). The server's address is currently 3.11.55.160. 
+* SFTP connection on port 22 to our server hosted in Amazon Web Services (AWS). The server's name is `batchserver.ukmeteors.co.uk`. 
 * HTTPS connection to github.com to update the software. 
 * HTTPS connection to AWS S3 storage to upload the data. 
 

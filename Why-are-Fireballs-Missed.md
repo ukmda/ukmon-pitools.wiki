@@ -1,6 +1,8 @@
 # RMS sometimes fails to identify bright meteors correctly. Why is this ? 
 
-To check for meteors, RMS looks for objects that move in a straight line through the video at a rate which is realistic for meteors.  To do this, RMS identifies the centre of the potential meteor in each frame (known as the centroid). 
+To check for meteors, RMS needs enough visible stars as explained [here](https://github.com/ukmda/ukmon-pitools/wiki/Why-are-meteors-sometimes-missed). If a fireball is very bright, or caught under moonlight, the stars may all be washed out. 
+
+Furthermore, RMS looks for objects that move in a straight line through the video at a rate which is realistic for meteors.  To do this, RMS identifies the centre of the potential meteor in each frame (known as the centroid). This can be a problem with fireballs. 
 
 ## Saturated Images 
 With most meteors the track is only a few pixels wide and a cross section through the track brightens then dims again in a classic bell curve around the central line, as shown below. This makes it fairly simple for RMS to calculate the location of the brightest point and hence calculate the track of the centroid. 

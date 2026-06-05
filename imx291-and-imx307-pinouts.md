@@ -1,7 +1,7 @@
 ### The image below shows the connector layout for the IMX291.  
 Ethernet is on the left (6-pin cable), power is on the right (4-pin, only two used). The sockets on the right in the images are not used. Note that the camera PoE cable usually has a thicker two-pin red/black cable which is unused. The one you need is the thin pair going into a 4-way plug, with two of the pins not connected to any wire. 
 
-[[/images/imx291-pinout.jpg|250]] [[/images/imx-291-pinout-labelled.png|250]]
+<img src="images/imx291-pinout.jpg" width="40%"> [[/images/imx-291-pinout-labelled.png|250]]
 
 
 ### These are the pin connections for the IMX307.

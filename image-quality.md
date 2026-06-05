@@ -45,7 +45,7 @@ Press any key to continue...
 
 The error indicates that the camera isn't responding when the software tries to connect to it. Usually, this is a cable or power issue, though it could be that the SD card is corrupt or even that the camera is dead. 
 
-First confirm that the Pi can't talk to the camera: open a terminal window on the Pi and type "ping 192.168.42.10". If this returns no packets, then the Pi is unable to communicate with the camera. If it DOES return packets, then the SD card is corrupt. Backup your config and reflash the card. 
+First confirm that the Pi can't talk to the camera: open a terminal window on the Pi and type "ping 192.168.42.10". If this returns no packets, then the Pi is unable to communicate with the camera. If it DOES return packets, then its possible that the camera firmware is nonstandard and it can't be easily used by RMS. 
 
 ## Camera/Pi Comms issues
 The commonest issue is that the PoE converter has failed, either at the Pi end or in the camera cable. Another possibility is that the network cable has failed internally.
@@ -59,5 +59,5 @@ Also try using a different network cable, if possible. Water can get into the ca
 If the camera comes to life when you plug in a 12v supply, then it is most likely the PoE adapters.  if it comes to life when you swap network cables, its a network cable fault. If neither helps, it could be a fault inside the camera cable. 
 
 ## IMX 291 and IMX307 connector layout
-Sometimes, the Camera Cable comes without the white connectors attached so the [imx291 pin layout](imx291-pinout)  and [imx307 pin layout](imx307-layout) may be useful. 
+Sometimes, the Camera Cable comes without the white connectors attached so the [pin layouts](https://github.com/ukmda/ukmon-pitools/wiki/imx291-and-imx307-pinouts). 
 

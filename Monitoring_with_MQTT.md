@@ -16,7 +16,7 @@ I use [Mosquitto](https://mosquitto.org/download/) which is available for most L
 sudo apt-get install mosquitto
 </code>
 
-Mosquitto supports anonymous connections, connections with username/password and TLS encryption. Setting passwords and TLS up is outside the scope of this document. For testing purposes and on a private network I suggest changing *allow_anonymous true* in */etc/mosquitto/mosquitto.conf*. 
+Mosquitto supports anonymous connections, connections with username/password and TLS encryption. Setting up passwords and TLS is outside the scope of this document. For testing purposes and on a private network I suggest changing *allow_anonymous true* in */etc/mosquitto/mosquitto.conf*. 
 
 Mosquitto installs as a system service and should automatically start. You can check this by typing
 <code>sudo systemctl status mosquitto </code>

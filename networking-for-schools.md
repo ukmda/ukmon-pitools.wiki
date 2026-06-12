@@ -1,7 +1,7 @@
 # Connecting via a Proxy or Firewall
 
-## Name Resolution
-The system needs to be able to resolve the following DNS entries: 
+## Name Resolution and Firewall Rules
+The system needs to be able to resolve and connect to the following DNS entries: 
 * gmn.uwo.ca
 * github.com
 * *.raspberrypi.org

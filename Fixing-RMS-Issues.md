@@ -6,7 +6,7 @@ Sometimes, RMS will stop working or will crash. However this isn't always the ca
 
 If you suspect RMS is having an issue, a good way to check is to manually run the RMS_Update.sh script in a Terminal Window:  
 ``` bash
-./Scripts/RMS_Update.sh
+./Scripts/RMS_Update.sh --force
 ```
 Pay close attention to the first 30 seconds or so. If you see any errors about damaged, zero-length, or missing files, then you have a problem. If RMs gets to the point where its compiling code, don't worry about any compiler warnings you will see - these are normal!   
 Note: even if you see an error, DO NOT interrupt this script - let it run to completion. Otherwise you may further corrupt RMS. 

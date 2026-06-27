@@ -47,6 +47,16 @@ Allow RMS to operate for two or three days then if everything seems ok, you can 
 * Run RMS's update script to compile and install the code.
 * Refresh UKMON's toolset. 
 
+## Special Case: KHT errors
+Sometimes, a crucial library KHT will be damaged. This requires special steps to repair it. 
+So, if you look at the RMS log and see errors relating to kht_wrapper, try the following:
+``` bash
+cd  ~/source/RMS
+rm -Rf build
+python setup.py install
+```
+This removes the folder in which RMS builds some libraries, then forces a rebuild. 
+
 # What if this doesnt work?
 You might also need to recreate the RMS python environment. This is quite fiddly and its usually easier just to backup your configuration then download a new 
 RMS image and burn a new SD card.  See [here](backup-restore) for instructions on how to backup and restore your config files. 

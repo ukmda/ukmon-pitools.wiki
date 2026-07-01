@@ -7,10 +7,15 @@ The easiest way to use it is to install it on your PC, Linux PC or Mac. There is
 
 You will also need to copy the ArchivedFiles folders to your PC or Mac, as explained [here](https://github.com/ukmda/ukmon-pitools/wiki/Pi-and-Camera-FAQ#How_can_i_copy_data_from_the_Pi).
 
-# Basic Usage
-Once installed, the programme is fairly easy to use. You can use it on any folder containing FF files and the corresponding FTP file, but normally you'll be using it on a folder in the ArchivedFiles area, which contains the images that RMS categorised as probable meteors.
+# Starting the App
+* On Windows, double-click the desktop icon. 
+* On a Pi, double-click the desktop icon and select `Execute in Terminal`
+* On Linux, open a Terminal window, make sure you have activated the RMS virtual environment, then type `python ~/source/cmn_binviewer/CMN_binViewer.py`
 
-From the File menu select a folder containing FF files that you want to examine The file-dialog will appear empty, but once you click Select the data will be loaded into the app on the left side. 
+# Basic Usage
+You can use it on any folder containing FF files and the corresponding FTP file, but normally you'll be using it on a folder in the ArchivedFiles area, which contains the images that RMS categorised as probable meteors.
+
+From the File menu select a folder containing FF files that you want to examine. The file-dialog will appear empty, but once you click `Select` the data will be loaded into the app on the left side. 
 
 Now you'll be able to go through the list viewing each file. Depending on your screen size you may need to select 1/2 size from the Resize menu. I also find Horizontal from the Layout menu is more usable. 
 

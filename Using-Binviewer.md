@@ -11,7 +11,9 @@ You will also need to copy the ArchivedFiles folders to your PC or Mac, as expla
 * On Windows, double-click the desktop icon. 
 * On a Pi, double-click the desktop icon and select `Execute in Terminal`
 * On Linux, open a Terminal window, make sure you have activated the RMS virtual environment, then type 
-`python ~/source/cmn_binviewer/CMN_binViewer.py`
+``` bash
+python ~/source/cmn_binviewer/CMN_binViewer.py
+```
 
 # Basic Usage
 You can use it on any folder containing FF files and the corresponding FTP file, but normally you'll be using it on a folder in the ArchivedFiles area, which contains the images that RMS categorised as probable meteors.

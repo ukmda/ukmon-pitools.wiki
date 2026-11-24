@@ -1,23 +1,23 @@
 If your camera is brand new, or if you've moved it, or sometimes just because over time the mount has sagged or moved, you will need to recalibrate the camera's view against the starfield. This is known as creating a platepar file. 
 
 # Before you start
-* Wait till you've had a night with clearish skies. You need to be able to see at least 20 stars in an image to calibrate the camera. 
-* Create a folder to hold a few good FF files. For this tutorial i will imagine you've created a folder /home/pi/calib. 
+Wait till you've had a night with clearish skies. You need to be able to see at least 20 stars in an image to calibrate the camera, with stars scattered across the whole field of view. Then: 
+* Create a folder to do calibration in. For this tutorial I will imagine you've created a folder /home/pi/calib. 
 * Copy a few FF*.fits files into this folder. Note: not the jpgs, these aren't useful!
-* Copy the RMS config file to the folder. The config file is called ~/source/RMS/.config and is a hidden file, so if you're working on the Pi you will need to select *view/show hidden* on the menu.
-* If you're starting from scratch, skip this next step. However if you're refining an old platepar file, copy the platepar file to the calib folder. The platepar is called *~/source/RMS/platepar_cmn2010.cal*. 
-* Edit the copy of *.config* and find the star_catalog_file line.
-* If you're using the new GMN Catalogue, no action is required. However if you're still using the older GAIA catalogue, comment it out with a semicolon and add a new line just below:
+* Copy the RMS config file, mask and existing platepar to the folder.  The config files are in `~/source/Stations/CAMID` on newer or multi cam builds, and in `~/source/RMS` on older builds, and you will need `.config`, `platepar_cmn2010.cal` and `mask.bmp`.
+* If you're starting from scratch, you don't need to copy the platepar or mask.
+* Open the copy of `.config` in a text editor, find the star_catalog_file line, and make sure you're using the `GMN_StarCatalog`.
+
 ``` bash
 star_catalog_file: GMN_StarCatalog
 ```
 
-* This switches from the GAIA catalogue to the GMN Star Catalogue . The GAIA catalogue doesn't contain the bright constellation stars and its a *lot* easier to work when you can see the constellations!  
+* The older GAIA catalogue doesn't contain the bright constellation stars and its a *lot* easier to work when you can see the constellations!  
 
 # Measure your camera's pointing Direction
 * using a compass or other means, roughly measure the bearing your camera is pointing in (azimuth). To the nearest 5 degrees is fine.
 * now measure the angle upwards from horizontal that it is pointing using a protractor or similar tool (elevation).
-* if your camera is rotated at an angle (for example to avoid an obstruction), measure that angle too (rot). 
+* if your camera is twisted at an angle (for example to avoid an obstruction), measure that angle too (rot). 
 
 # Now start skyfit2 
 * Open a terminal window and start skyfit2 like this:
@@ -30,7 +30,7 @@ This instructs skyfit to read the right configuration file.
   * However if you're creating a brand new platepar cancel this dialog, then in the next dialog box enter your cameras azimuth, altitude and rotation (you can enter zero for the last if its not twisted round). 
 * the main SkyFit2 window will open. Press F1 to hide the help instructions, and Press F1 again to reveal them. 
 * Select the Fit Parameters pane on the right and make sure that the radial7-odd distortion method, refraction, equal aspect and asymmetric correction are all selected.
-* If you are working from an existing platepar file, tick the box "Only fit pointing". This will speed up the fitting process. 
+* If you are working from an existing good platepar file, tick the box "Only fit pointing". This will speed up the fitting process. 
 * Roughly visually align the starfield using the keyboard:
   * move with A/D/W/S and rotate with Q/E. 
   * Full keymaps are on the help panels. For example there are keystrokes to stretch or shrink the map. 
@@ -55,4 +55,5 @@ This instructs skyfit to read the right configuration file.
 
 # Finally
 * Copy the platepar file to ~/source/RMS on the Pi, overwriting any existing platepar file. 
+* If you changed the star catalog in the config file, make the same change in the original config file.
 * If you want to reprocess older data using this file, you can do so - see [[here|Reprocessing RMS Data]]. 
